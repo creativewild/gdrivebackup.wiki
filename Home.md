@@ -87,10 +87,13 @@ and paste the following:
 `#!/bin/sh`
 
 `WEBSITE="site_folder_name"`
+
 `DATABASE="db_name"`
 
 `DBUSER="root"`
+
 `DBPW="password"`
+
 `DATE='date +%d%m%y%H%M'`
 
 `mysqldump -u $DBUSER -p${DBPW} $DATABASE | gzip > /opt/backups/dbbackup_${DATABASE}_${DATE}.bak.gz`
