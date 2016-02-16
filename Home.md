@@ -91,7 +91,7 @@ and paste the following:
 
 `DBUSER="root"`
 `DBPW="password"`
-`DATE=/`date +%d%m%y%H%M/``
+`DATE='date +%d%m%y%H%M'`
 
 `mysqldump -u $DBUSER -p${DBPW} $DATABASE | gzip > /opt/backups/dbbackup_${DATABASE}_${DATE}.bak.gz`
 
