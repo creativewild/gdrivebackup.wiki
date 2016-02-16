@@ -1,4 +1,4 @@
-This guide assumes you are runing under the root user. If you are running under another user please sjust paths as approrpiated.
+This guide assumes you are running under the root user. If you are running under another user please sjust paths as appropriated.
 
 ### STEP 1 - Download the jdrivesync:
 
@@ -8,7 +8,7 @@ version: jdrivesync-0.3.0-jar-with-dependencies.jar
 `wget https://github.com/siom79/jdrivesync/releases/download/jdrivesync-0.3.0/jdrivesync-0.3.0-jar-with-dependencies.jar`
 
 
-STEP 2 - Remove any existing java version:
+###STEP 2 - Remove any existing java version:
 
 `apt-get remove openjdk-6-*`
 `apt-get remove openjdk-7-*`
@@ -39,11 +39,11 @@ should display:
 `/opt/jdk/jdk1.8.0_05/bin/javac - priority 100`
 `Current 'best' version is '/opt/jdk/jdk1.8.0_05/bin/javac'.`
 
-STEP 4 - Create the following directories:
+###STEP 4 - Create the following directories:
 `/opt/bkp_scripts/`
 `/opt/backups/`
 
-STEP 5 - Config Jdrivesync
+###STEP 5 - Config Jdrivesync
 
 Move the file jdrivesync-0.3.0-jar-with-dependencies.jar on step 1 to the /opt/bkp_scripts/ directory:
 
@@ -55,9 +55,9 @@ Go to the folder bkp_scripts
 rename the file
 `mv jdrivesync-0.3.0-jar-with-dependencies.jar jdrivesync.jar`
 
-create a direcotry on your google drive that will be used for this initial sync (it can be removed afterwards)
+create a directory on your Google drive that will be used for this initial sync (it can be removed afterwards)
 
-Since you will be running jdrive for the first time it will ask you to setup the auth_token, to do that you run the following:
+Since you will be running jdrive for the first time it will ask you to setup the auth_token, to do that you run them following:
 `java -jar jdrivesync.jar -u -l '/tmp' -r 'tempsync' --no-delete`
 
 you will be presented with something like this:
@@ -67,14 +67,14 @@ you will be presented with something like this:
 `Please enter the code:`
 
 
-Copy the url and paste it on the web borwser to get the oauth code, copy the oauth code and paste it into the terminal and press enter.
+Copy the url and paste it on the web browser to get the oauth code, copy the oauth code and paste it into the terminal and press enter.
 As of now a file will be created in the ~/ folder, this file is called `.jdrivesync` and contains the oauth token. THIS FILE SHOULD NOT BE DELETED.
 
-STEP 6 - Create the bash file for the backup instructions:
+###STEP 6 - Create the bash file for the backup instructions:
 
 inside /opt/bkp_scripts we will be creating a file called backup.sh
 
-use you prefered editor (I like vim, but you can use nano or vi)
+use you preferred editor (I like vim, but you can use nano or vi)
 
 `vim backup.sh`
 
@@ -82,8 +82,8 @@ and paste the following:
 
 `#!/bin/sh`
 
-`WEBSITE="r4p3_net"`
-`DATABASE="db_r4p3_net"`
+`WEBSITE="site_folder_name"`
+`DATABASE="db_name"`
 
 `DBUSER="root"`
 `DBPW="password"`
@@ -107,7 +107,7 @@ STEP 7 - Create a CronJob
 from the shell run:
 `crontab -e`
 
-and past the follwoing (this line assumes a backup every 30 minutes)
+and past the following (this line assumes a backup every 30 minutes)
 
 `*/30 * * * * /opt/bkp_scripts/backup.sh >/dev/null 2>&1`
 
