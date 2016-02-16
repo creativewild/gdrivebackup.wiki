@@ -11,10 +11,9 @@ version: jdrivesync-0.3.0-jar-with-dependencies.jar
 STEP 2 - Remove any existing java version:
 
 `apt-get remove openjdk-6-*`
-
 `apt-get remove openjdk-7-*`
 
-STEP 3 - Install Oracle Java 8 jdk:
+###STEP 3 - Install Oracle Java 8 jdk:
 `wget --header "Cookie: oraclelicense=accept-securebackup-cookie" http://download.oracle.com/otn-pub/java/jdk/8u5-b13/jdk-8u5-linux-x64.tar.gz`
 `mkdir -p /opt/jdk`
 `tar -zxf jdk-8u5-linux-x64.tar.gz -C /opt/jdk`
