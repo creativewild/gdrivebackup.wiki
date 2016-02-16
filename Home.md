@@ -1,9 +1,10 @@
 This guide assumes you are runing under the root user. If you are running under another user please sjust paths as approrpiated.
 
-STEP 1 - Download the jdrivesync:
+### STEP 1 - Download the jdrivesync:
 
 https://github.com/siom79/jdrivesync/releases
--> jdrivesync-0.3.0-jar-with-dependencies.jar
+version: jdrivesync-0.3.0-jar-with-dependencies.jar
+
 `wget https://github.com/siom79/jdrivesync/releases/download/jdrivesync-0.3.0/jdrivesync-0.3.0-jar-with-dependencies.jar`
 
 
