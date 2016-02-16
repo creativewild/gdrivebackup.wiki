@@ -95,6 +95,7 @@ and paste the following:
 `gzip /opt/backups/sitebackup_${WEBSITE}_${DATE}.tar`
 
 `find /opt/backups/site* -mtime +1 -exec rm {} \;`
+
 `find /opt/backups/db* -mtime +1 -exec rm {} \;`
 
 `sleep 10`
